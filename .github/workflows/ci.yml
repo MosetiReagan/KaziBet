@@ -39,6 +39,9 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
+      - name: Lint workspace source
+        run: pnpm lint
+
       - name: Build monorepo packages
         run: pnpm -r build
 
