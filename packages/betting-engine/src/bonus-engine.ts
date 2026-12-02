@@ -157,13 +157,13 @@ export class BonusEngine {
 
     // Update wallet bonus balance atomically
     await this.db.transaction(async (tx) => {
-      let wallet = await tx.wallets.findFirst(params.tenantId, {
+      const wallet = await tx.wallets.findFirst(params.tenantId, {
         userId: params.userId,
         currency: 'KES'
       });
 
       if (!wallet) {
-        wallet = await tx.wallets.create(params.tenantId, {
+        await tx.wallets.create(params.tenantId, {
           id: generateId(),
           tenantId: params.tenantId,
           userId: params.userId,
@@ -261,13 +261,13 @@ export class BonusEngine {
 
     // Update wallet bonus balance atomically
     await this.db.transaction(async (tx) => {
-      let wallet = await tx.wallets.findFirst(params.tenantId, {
+      const wallet = await tx.wallets.findFirst(params.tenantId, {
         userId: params.userId,
         currency: 'KES'
       });
 
       if (!wallet) {
-        wallet = await tx.wallets.create(params.tenantId, {
+        await tx.wallets.create(params.tenantId, {
           id: generateId(),
           tenantId: params.tenantId,
           userId: params.userId,

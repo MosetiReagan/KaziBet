@@ -151,8 +151,6 @@ export class SettlementRuleEvaluator {
             status = 'VOID'; // Push
           } else if (E === -0.25) {
             status = 'HALF_LOST';
-          } else {
-            status = 'LOST';
           }
 
           outcomeMap.set(sel.id, { status, deadHeatFactor: 1.0 });

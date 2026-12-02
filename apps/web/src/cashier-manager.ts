@@ -46,7 +46,7 @@ export class CashierManager {
    * Accepts: +2547XXXXXXXX, 07XXXXXXXX, 2547XXXXXXXX, 01XXXXXXXX
    */
   public static validateKenyanPhone(phone: string): { valid: boolean; normalized: string; error?: string } {
-    const cleaned = phone.replace(/[\s\-]/g, '');
+    const cleaned = phone.replace(/[\s-]/g, '');
     const msisdnRegex = /^(?:\+?254|0)?([17]\d{8})$/;
     const match = cleaned.match(msisdnRegex);
     if (!match) {
