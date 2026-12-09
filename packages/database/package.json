@@ -12,7 +12,7 @@
     "@kazibet/config": "workspace:*",
     "@kazibet/shared": "workspace:*",
     "@prisma/client": "^6.19.3",
-    "ioredis": "^6.0.0"
+    "ioredis": "^6.1.1"
   },
   "devDependencies": {
     "@types/ioredis": "^5.0.0",
